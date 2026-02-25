@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Training and inference artifacts
+runs/
+outputs/
+*.pt
+
+# Local camera config with credentials (copy from configs/cameras.example.yaml)
+configs/cameras.yaml
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

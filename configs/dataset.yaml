@@ -1,0 +1,13 @@
+path: ''
+train:
+- D:/projects/tft_detecting_people_count/data/PartA/train/images
+- D:/projects/tft_detecting_people_count/data/PartB/train/images
+val:
+- D:/projects/tft_detecting_people_count/data/PartA/valid/images
+- D:/projects/tft_detecting_people_count/data/PartB/valid/images
+test:
+- D:/projects/tft_detecting_people_count/data/PartA/test/images
+- D:/projects/tft_detecting_people_count/data/PartB/test/images
+names:
+  0: person
+nc: 1

@@ -1,0 +1,2 @@
+"""People counting project package."""
+

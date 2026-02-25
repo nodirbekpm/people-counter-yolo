@@ -1,0 +1,21 @@
+cameras:
+  cam1:
+    rtsp_url: "rtsp://USERNAME:PASSWORD@CAMERA_IP:554/stream1"
+    conf: 0.40
+    iou: 0.50
+    imgsz: 640
+    infer_every_sec: 0.5
+    show_window: true
+    reconnect_delay_sec: 3.0
+    use_tracking: true
+    tracker: "bytetrack.yaml"
+  cam2:
+    rtsp_url: "rtsp://USERNAME:PASSWORD@CAMERA_IP:554/stream1"
+    conf: 0.30
+    iou: 0.45
+    imgsz: 512
+    infer_every_sec: 0.7
+    show_window: true
+    reconnect_delay_sec: 3.0
+    use_tracking: false
+    tracker: "bytetrack.yaml"
